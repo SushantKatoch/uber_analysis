@@ -1,0 +1,72 @@
+
+NCR Ride Bookings Comprehensive Analysis Report
+===============================================
+
+Generated on: 2026-01-29 11:45:06
+Dataset Overview:
+-----------------
+- Total Records: 150,000
+- Date Range: 2024-01-01 00:00:00 to 2024-12-30 00:00:00
+- Unique Customers: 148,788
+- Unique Vehicles: 7
+- Total Booking Value: ₹51,846,183.00 (excluding nulls)
+
+Key Findings:
+-------------
+
+1. Booking Status Distribution:
+   - Completed bookings: 93,000 (62.0%)
+   - No Driver Found: 10,500 (7.0%)
+   - Incomplete rides: 9,000 (6.0%)
+
+2. Vehicle Type Popularity:
+   - Most popular: Auto (37,419 bookings)
+   - Top 3 vehicles: Auto, Go Mini, Go Sedan
+
+3. Temporal Patterns:
+   - Peak hour: 18:00 (with 12397 bookings)
+   - Busiest day: Monday (with 21644 bookings)
+
+4. Financial Metrics:
+   - Average booking value: ₹508.30
+   - Highest average by vehicle: ₹511.50 (Go Sedan)
+   - Total revenue potential: ₹51,846,183.00
+
+5. Service Quality:
+   - Average driver rating: 4.23
+   - Average customer rating: 4.40
+   - Most common payment method: UPI
+
+Business Insights:
+------------------
+
+1. Peak Hours: The service experiences highest demand during [18, 19, 17] hours, suggesting optimal driver allocation during these periods.
+
+2. Vehicle Preference: Auto is the most preferred vehicle type, indicating strong demand for this category.
+
+3. Completion Rate: 62.0% of bookings are completed, with 7.0% failing due to lack of drivers.
+
+4. Revenue Opportunities: Go Sedan generates the highest average revenue per trip, suggesting premium pricing strategy for this vehicle type.
+
+5. Service Improvements: Addressing the 'No Driver Found' issue should be a priority as it represents 7.0% of failed bookings.
+
+Recommendations:
+---------------
+
+1. Increase driver availability during peak hours ([18, 19, 17]) to reduce 'No Driver Found' instances.
+
+2. Optimize pricing for Go Sedan vehicles given their higher revenue potential.
+
+3. Focus on improving completion rates by addressing the root causes of incomplete rides and no-driver-found scenarios.
+
+4. Leverage the popularity of Auto to enhance marketing and customer acquisition strategies.
+
+5. Implement incentive programs during low-demand hours/days to balance the load distribution.
+
+Technical Details:
+------------------
+- Dataset Size: 109.90 MB
+- Missing Values: 
+  - Avg VTAT: 10500 (7.0%)
+  - Avg CTAT: 48000 (32.0%)
+  - Booking Value: 48000 (32.0%)
